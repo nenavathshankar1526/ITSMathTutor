@@ -1,0 +1,356 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/pc8/ontologies/2025/11/untitled-ontology-4/"
+  xml:base="http://www.semanticweb.org/pc8/ontologies/2025/11/untitled-ontology-4/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:xml="http://www.w3.org/XML/1998/namespace"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:MathAreaTutor="http://www.example.org/MathAreaTutor#">
+  <owl:Ontology rdf:about="http://www.example.org/MathAreaTutor" />
+
+  <!--  Object Properties -->
+
+  <!-- MathAreaTutor#explainsConcept -->
+
+  <owl:ObjectProperty rdf:about="http://www.example.org/MathAreaTutor#explainsConcept">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+    <rdfs:domain>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#TutorialStep" />
+      </owl:Restriction>
+    </rdfs:domain>
+    <rdfs:range>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#Concept" />
+      </owl:Restriction>
+    </rdfs:range>
+  </owl:ObjectProperty>
+
+  <!-- MathAreaTutor#hasFormula -->
+
+  <owl:ObjectProperty rdf:about="http://www.example.org/MathAreaTutor#hasFormula">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+    <rdfs:domain>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#Shape" />
+      </owl:Restriction>
+    </rdfs:domain>
+    <rdfs:range>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#Formula" />
+      </owl:Restriction>
+    </rdfs:range>
+  </owl:ObjectProperty>
+
+  <!-- MathAreaTutor#hasMisconception -->
+
+  <owl:ObjectProperty rdf:about="http://www.example.org/MathAreaTutor#hasMisconception">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+    <rdfs:domain>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#StudentModel" />
+      </owl:Restriction>
+    </rdfs:domain>
+    <rdfs:range>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom
+          rdf:resource="http://www.example.org/MathAreaTutor#Misconception" />
+      </owl:Restriction>
+    </rdfs:range>
+  </owl:ObjectProperty>
+
+  <!-- MathAreaTutor#hasPrerequisite -->
+
+  <owl:ObjectProperty rdf:about="http://www.example.org/MathAreaTutor#hasPrerequisite">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+    <rdfs:domain>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#Concept" />
+      </owl:Restriction>
+    </rdfs:domain>
+    <rdfs:range>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#Concept" />
+      </owl:Restriction>
+    </rdfs:range>
+  </owl:ObjectProperty>
+
+  <!-- MathAreaTutor#hasQuestion -->
+
+  <owl:ObjectProperty rdf:about="http://www.example.org/MathAreaTutor#hasQuestion">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+    <rdfs:domain>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#Shape" />
+      </owl:Restriction>
+    </rdfs:domain>
+    <rdfs:range>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#Question" />
+      </owl:Restriction>
+    </rdfs:range>
+  </owl:ObjectProperty>
+
+  <!-- MathAreaTutor#performedBy -->
+
+  <owl:ObjectProperty rdf:about="http://www.example.org/MathAreaTutor#performedBy">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+    <rdfs:domain>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom
+          rdf:resource="http://www.example.org/MathAreaTutor#PerformanceRecord" />
+      </owl:Restriction>
+    </rdfs:domain>
+    <rdfs:range>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#Student" />
+      </owl:Restriction>
+    </rdfs:range>
+  </owl:ObjectProperty>
+
+  <!-- MathAreaTutor#relatedToShape -->
+
+  <owl:ObjectProperty rdf:about="http://www.example.org/MathAreaTutor#relatedToShape">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+    <rdfs:domain>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom
+          rdf:resource="http://www.example.org/MathAreaTutor#Misconception" />
+      </owl:Restriction>
+    </rdfs:domain>
+    <rdfs:range>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#Shape" />
+      </owl:Restriction>
+    </rdfs:range>
+  </owl:ObjectProperty>
+
+  <!-- Data properties -->
+
+  <!-- MathAreaTutor#difficultyLevel -->
+
+  <owl:DatatypeProperty rdf:about="http://www.example.org/MathAreaTutor#difficultyLevel">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty" />
+    <rdfs:domain>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#Question" />
+      </owl:Restriction>
+    </rdfs:domain>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer" />
+  </owl:DatatypeProperty>
+
+  <!-- MathAreaTutor#formulaString -->
+
+  <owl:DatatypeProperty rdf:about="http://www.example.org/MathAreaTutor#formulaString">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty" />
+    <rdfs:domain>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#Formula" />
+      </owl:Restriction>
+    </rdfs:domain>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+
+  <!-- MathAreaTutor#stepNumber -->
+
+  <owl:DatatypeProperty rdf:about="http://www.example.org/MathAreaTutor#stepNumber">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty" />
+    <rdfs:domain>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom rdf:resource="http://www.example.org/MathAreaTutor#TutorialStep" />
+      </owl:Restriction>
+    </rdfs:domain>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer" />
+  </owl:DatatypeProperty>
+
+  <!-- MathAreaTutor#studentScore -->
+
+  <owl:DatatypeProperty rdf:about="http://www.example.org/MathAreaTutor#studentScore">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty" />
+    <rdfs:domain>
+      <owl:Restriction>
+        <owl:onProperty rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty" />
+        <owl:someValuesFrom
+          rdf:resource="http://www.example.org/MathAreaTutor#PerformanceRecord" />
+      </owl:Restriction>
+    </rdfs:domain>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float" />
+  </owl:DatatypeProperty>
+
+  <!--  Classes -->
+
+  <!-- MathAreaTutor#CalculationError -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#CalculationError">
+    <rdfs:subClassOf rdf:resource="http://www.example.org/MathAreaTutor#Formula" />
+  </owl:Class>
+
+  <!-- MathAreaTutor#Circle -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#Circle">
+    <rdfs:subClassOf rdf:resource="http://www.example.org/MathAreaTutor#Shape" />
+  </owl:Class>
+
+  <!-- MathAreaTutor#Concept -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#Concept" />
+
+  <!-- MathAreaTutor#Formula -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#Formula" />
+
+  <!-- MathAreaTutor#InputQuestion -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#InputQuestion">
+    <rdfs:subClassOf rdf:resource="http://www.example.org/MathAreaTutor#Question" />
+  </owl:Class>
+
+  <!-- MathAreaTutor#MCQQuestion -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#MCQQuestion">
+    <rdfs:subClassOf rdf:resource="http://www.example.org/MathAreaTutor#Question" />
+  </owl:Class>
+
+  <!-- MathAreaTutor#Misconception -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#Misconception" />
+
+  <!-- MathAreaTutor#PerformanceRecord -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#PerformanceRecord" />
+
+  <!-- MathAreaTutor#Question -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#Question" />
+
+  <!-- MathAreaTutor#Rectangle -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#Rectangle">
+    <rdfs:subClassOf rdf:resource="http://www.example.org/MathAreaTutor#Shape" />
+  </owl:Class>
+
+  <!-- MathAreaTutor#Shape -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#Shape" />
+
+  <!-- MathAreaTutor#Square -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#Square">
+    <rdfs:subClassOf rdf:resource="http://www.example.org/MathAreaTutor#Shape" />
+  </owl:Class>
+
+  <!-- MathAreaTutor#Student -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#Student" />
+
+  <!-- MathAreaTutor#StudentModel -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#StudentModel" />
+
+  <!-- MathAreaTutor#Triangle -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#Triangle">
+    <rdfs:subClassOf rdf:resource="http://www.example.org/MathAreaTutor#Shape" />
+  </owl:Class>
+
+  <!-- MathAreaTutor#TutorialStep -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#TutorialStep" />
+
+  <!-- MathAreaTutor#WrongFormulaUse -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#WrongFormulaUse">
+    <rdfs:subClassOf rdf:resource="http://www.example.org/MathAreaTutor#Formula" />
+  </owl:Class>
+
+  <!-- MathAreaTutor#WrongMeasurement -->
+
+  <owl:Class rdf:about="http://www.example.org/MathAreaTutor#WrongMeasurement">
+    <rdfs:subClassOf rdf:resource="http://www.example.org/MathAreaTutor#Formula" />
+  </owl:Class>
+
+  <!-- MathAreaTutor#CircleAreaFormula -->
+
+  <owl:NamedIndividual rdf:about="http://www.example.org/MathAreaTutor#CircleAreaFormula">
+    <rdf:type rdf:resource="http://www.example.org/MathAreaTutor#Formula" />
+    <MathAreaTutor:formulaString>Area = π × radius²</MathAreaTutor:formulaString>
+  </owl:NamedIndividual>
+
+  <!-- MathAreaTutor#Circle_Area -->
+
+  <owl:NamedIndividual rdf:about="http://www.example.org/MathAreaTutor#Circle_Area">
+    <rdf:type rdf:resource="http://www.example.org/MathAreaTutor#Circle" />
+    <MathAreaTutor:hasFormula
+      rdf:resource="http://www.example.org/MathAreaTutor#CircleAreaFormula" />
+  </owl:NamedIndividual>
+
+  <!-- MathAreaTutor#Q1_Triangle_MCQ -->
+
+  <owl:NamedIndividual rdf:about="http://www.example.org/MathAreaTutor#Q1_Triangle_MCQ">
+    <rdf:type rdf:resource="http://www.example.org/MathAreaTutor#MCQQuestion" />
+    <MathAreaTutor:difficultyLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</MathAreaTutor:difficultyLevel>
+  </owl:NamedIndividual>
+
+  <!-- MathAreaTutor#RectangleAreaFormula -->
+
+  <owl:NamedIndividual rdf:about="http://www.example.org/MathAreaTutor#RectangleAreaFormula">
+    <rdf:type rdf:resource="http://www.example.org/MathAreaTutor#Formula" />
+    <MathAreaTutor:formulaString>Area = length × width</MathAreaTutor:formulaString>
+  </owl:NamedIndividual>
+
+  <!-- MathAreaTutor#Rectangle_Area -->
+
+  <owl:NamedIndividual rdf:about="http://www.example.org/MathAreaTutor#Rectangle_Area">
+    <rdf:type rdf:resource="http://www.example.org/MathAreaTutor#Rectangle" />
+    <MathAreaTutor:hasFormula
+      rdf:resource="http://www.example.org/MathAreaTutor#RectangleAreaFormula" />
+  </owl:NamedIndividual>
+
+  <!-- MathAreaTutor#SquareAreaFormula -->
+
+  <owl:NamedIndividual rdf:about="http://www.example.org/MathAreaTutor#SquareAreaFormula">
+    <rdf:type rdf:resource="http://www.example.org/MathAreaTutor#Formula" />
+    <MathAreaTutor:formulaString>Area = side × side</MathAreaTutor:formulaString>
+  </owl:NamedIndividual>
+
+  <!-- MathAreaTutor#Square_Area -->
+
+  <owl:NamedIndividual rdf:about="http://www.example.org/MathAreaTutor#Square_Area">
+    <rdf:type rdf:resource="http://www.example.org/MathAreaTutor#Square" />
+    <MathAreaTutor:hasFormula
+      rdf:resource="http://www.example.org/MathAreaTutor#SquareAreaFormula" />
+  </owl:NamedIndividual>
+
+  <!-- MathAreaTutor#TriangleAreaFormula -->
+
+  <owl:NamedIndividual rdf:about="http://www.example.org/MathAreaTutor#TriangleAreaFormula">
+    <rdf:type rdf:resource="http://www.example.org/MathAreaTutor#Formula" />
+    <MathAreaTutor:formulaString>Area = (base × height) / 2</MathAreaTutor:formulaString>
+  </owl:NamedIndividual>
+
+  <!-- MathAreaTutor#Triangle_Area -->
+
+  <owl:NamedIndividual rdf:about="http://www.example.org/MathAreaTutor#Triangle_Area">
+    <rdf:type rdf:resource="http://www.example.org/MathAreaTutor#Triangle" />
+    <MathAreaTutor:hasFormula
+      rdf:resource="http://www.example.org/MathAreaTutor#TriangleAreaFormula" />
+  </owl:NamedIndividual>
+</rdf:RDF>
